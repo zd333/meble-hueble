@@ -1,0 +1,40 @@
+# =====================================================================================================
+# lr-wc-shelves — 4 spare shelves for the bathroom WC column, loose, cut from the living-room board
+# =====================================================================================================
+#
+# NOT A CABINET and NOT FOR THE LIVING ROOM. The user wants 4 more shelves for the upper cabinet of
+# `wc-column` (bathroom) and is fine with them in U750 instead of U604, so they ride this order.
+# Same size as wc-column's shelf-l / shelf-r: 339 × 176, front edge (1) banded 1 mm. They rest on
+# Ø5 pins drilled on site — no supplier drilling. If wc-column's shelves ever change, copy them here.
+# =====================================================================================================
+
+id: lr-wc-shelves
+name: "Spare shelves for the bathroom WC column"
+kind: custom
+category: base               # nothing consumes this for a loose-panel entry; `base` keeps the loader happy
+construction: none           # no joinery at all
+dimensions: {width: 339, height: 72, depth: 176}    # viewer envelope only: 4 shelves stacked
+position: {x: 1400, y: -1500, z: 0, rotation: 0}    # VIEWER PLACEHOLDER — a pile on the floor, clear of the set
+defaults: {material: u750-18, edgeband: eb-u750-1}
+back: {}
+plinth: {}
+
+panels:
+
+- id: shelf
+  name: "WC column shelf 339×176"
+  element_type: panel
+  role: shelf
+  quantity: 4
+  width: 339
+  height: 176
+  grain: any
+  edge_banding: {edges: {1: eb-u750-1}, glue_type: long}
+  holes: []                   # rests on 4 × Ø5 pins, drilled on site
+  placement: {pos: [0, 0, 0], step: [0, 0, 18]}
+
+assembly:
+  fittings:
+  - {id: pins, hardware: shelf-pin-5, drilling: none, quantity: 16, shelves: [shelf]}   # 4 per shelf, holes drilled on site
+
+parts: []

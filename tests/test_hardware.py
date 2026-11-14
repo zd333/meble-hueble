@@ -131,17 +131,22 @@ def test_a_through_hole_that_is_not_a_pin_is_not_counted(proj):
 
 EXPECTED = {
     ("angle-bracket-40", None): 8,       # entryway: wall anchors (ew-base, ew-upper) + the two open shelves
-    ("confirmat-7x50", None): 170,
+    ("confirmat-7x50", None): 200,
     ("dowel-8x30", None): 4,             # entryway hall: ew-upper aligned on the corner base
     ("hinge-alu-frame", "full"): 12,     # living room: the Topal glass doors (plates only are ours)
-    ("hinge-clip-110", "full"): 31,
-    ("hinge-clip-110", "half"): 9,      # incl. ew-base: the corner door hangs on the shared gable
+    ("hinge-clip-110", "full"): 11,
+    ("hinge-clip-110", "half"): 5,      # incl. ew-base: the corner door hangs on the shared gable
+    ("hinge-clip-110-bm", "full"): 6,    # living room: the bench doors close soft (BLUMOTION)
+    ("hinge-clip-110-bm", "half"): 2,
+    ("hinge-clip-95-corner", "inset"): 2,  # bench door hung on the fixed corner strip
+    ("hinge-clip-110-free", "full"): 12, # living room: TIP-ON doors need UNSPRUNG hinges
+    ("hinge-clip-110-free", "half"): 4,
     ("hinge-clip-110", "inset"): 16,     # entryway: wardrobe doors + the hall inner door (ew-upper)
     ("leveler-glide", None): 6,          # entryway: ew-base stands on glides, no bottom panel
     ("plinth-corner", None): 3,
-    ("plinth-leg", None): 28,
-    ("rafix-20", None): 133,
-    ("shelf-pin-5", None): 43,           # entryway hall: 2 shoe shelves × 4 pins in each base cabinet
+    ("plinth-leg", None): 30,
+    ("rafix-20", None): 138,
+    ("shelf-pin-5", None): 59,           # entryway hall: 2 shoe shelves × 4 pins in each base cabinet; +16 lr-wc-shelves
     ("slide-bb-350", None): 2,
     ("tip-on", None): 17,
 }
@@ -160,8 +165,8 @@ def test_the_hinge_overlays_are_never_merged(proj):
     assert len(hinges) == 3, "the overlays collapsed into fewer lines"
     assert sorted(l.variant for l in hinges) == ["full", "half", "inset"]
     half = next(l for l in hinges if l.variant == "half")
-    assert sorted(half.per_cabinet) == ["ew-base", "lr-line", "wc-column"], \
-        "only wc-column, lr-line and ew-base hang a door on a gable shared with the next bay"
+    assert sorted(half.per_cabinet) == ["ew-base", "wc-column"], \
+        "only wc-column and ew-base hang a sprung door on a gable shared with the next bay"
 
 
 def test_the_real_collared_pin_count(proj):

@@ -8,8 +8,10 @@
 # World frame: origin = inner corner (window wall × left wall); x along the window wall, y negative
 # into the room, z up. Plinth 80 (adjustable legs + clip-on board, see lr-plinth).
 #
-# World y −3050..−1250: it ends 350 mm before the outer corner (crooked corner + the socket ~200 from
-# it stays free). Three 600 bays on two gables; rows 80..490 and 490..870 U750 doors, 870..1250 IKEA
+# World y −3050..−1250: it ends 350 mm before the outer corner (crooked corner; the socket's edge is 262
+# from that corner, so 88 mm stays free). NO BACK (owner, 2026-11-13: no HDF anywhere): the drywall is
+# flat, the box is screwed to the vitrine beside it, which has a back and keeps it square, and to the
+# wall with brackets on site. Carcass 297 deep, so it stands 3 mm off the wall. Three 600 bays on two gables; rows 80..490 and 490..870 U750 doors, 870..1250 IKEA
 # HEDEVIKEN oak doors (bought, element_type front). IKEA BESTÅ 180×42 oak top ripped to 320 (bought,
 # element_type countertop). Shelves at 490 and 870 in every bay, on rafix; bay 2 uses a different rafix
 # spacing (80/217 vs 50/247) so the bolts on the two faces of a gable never meet inside it.
@@ -25,7 +27,7 @@ construction: confirmat
 dimensions: {width: 1800, height: 1250, depth: 300}
 position: {x: 300, y: -3050, z: 0, rotation: 90}
 defaults: {material: u750-18, edgeband: eb-u750-1}
-back: {type: surface}
+back: {}
 plinth: {}
 
 panels:
@@ -129,18 +131,6 @@ panels:
     spacing: 98.5
     src: cf-top-r
   placement: {pos: [18, 0, 1232]}
-
-- id: back
-  name: "Back (HDF)"
-  element_type: panel
-  role: back
-  material: hdf-3
-  width: 1800
-  height: 1170
-  grain: any
-  edge_banding: {}
-  holes: []
-  placement: {pos: [0, 297, 80]}
 
 - id: gable-1
   name: "Gable @600"
@@ -267,7 +257,7 @@ panels:
   grain: any
   edge_banding: {all_edges: true, band: eb-u750-2, glue_type: long}
   holes:
-  - {face: inner, x: 22.5, y: 100, dia: 35, depth: 12, type: multi, count: 2, spacing: 206, direction: y}
+  - {face: inner, x: 22.5, y: 100, dia: 35, depth: 13, type: multi, count: 2, spacing: 206, direction: y}
   placement: {pos: [2, -18, 82]}
 
 - id: door-b1-2
@@ -279,7 +269,7 @@ panels:
   grain: any
   edge_banding: {all_edges: true, band: eb-u750-2, glue_type: long}
   holes:
-  - {face: inner, x: 22.5, y: 100, dia: 35, depth: 12, type: multi, count: 2, spacing: 176, direction: y}
+  - {face: inner, x: 22.5, y: 100, dia: 35, depth: 13, type: multi, count: 2, spacing: 176, direction: y}
   placement: {pos: [2, -18, 492]}
 
 - id: oak-b1
@@ -304,7 +294,7 @@ panels:
   grain: any
   edge_banding: {all_edges: true, band: eb-u750-2, glue_type: long}
   holes:
-  - {face: inner, x: 22.5, y: 100, dia: 35, depth: 12, type: multi, count: 2, spacing: 206, direction: y}
+  - {face: inner, x: 22.5, y: 100, dia: 35, depth: 13, type: multi, count: 2, spacing: 206, direction: y}
   placement: {pos: [602, -18, 82]}
 
 - id: door-b2-2
@@ -316,7 +306,7 @@ panels:
   grain: any
   edge_banding: {all_edges: true, band: eb-u750-2, glue_type: long}
   holes:
-  - {face: inner, x: 22.5, y: 100, dia: 35, depth: 12, type: multi, count: 2, spacing: 176, direction: y}
+  - {face: inner, x: 22.5, y: 100, dia: 35, depth: 13, type: multi, count: 2, spacing: 176, direction: y}
   placement: {pos: [602, -18, 492]}
 
 - id: oak-b2
@@ -341,7 +331,7 @@ panels:
   grain: any
   edge_banding: {all_edges: true, band: eb-u750-2, glue_type: long}
   holes:
-  - {face: inner, x: 573.5, y: 100, dia: 35, depth: 12, type: multi, count: 2, spacing: 206, direction: y}
+  - {face: inner, x: 573.5, y: 100, dia: 35, depth: 13, type: multi, count: 2, spacing: 206, direction: y}
   placement: {pos: [1202, -18, 82]}
 
 - id: door-b3-2
@@ -353,7 +343,7 @@ panels:
   grain: any
   edge_banding: {all_edges: true, band: eb-u750-2, glue_type: long}
   holes:
-  - {face: inner, x: 573.5, y: 100, dia: 35, depth: 12, type: multi, count: 2, spacing: 176, direction: y}
+  - {face: inner, x: 573.5, y: 100, dia: 35, depth: 13, type: multi, count: 2, spacing: 176, direction: y}
   placement: {pos: [1202, -18, 492]}
 
 - id: oak-b3
@@ -404,12 +394,12 @@ assembly:
   - {id: rf-sh-b3-490-r, hardware: rafix-20, drilling: manual, through: sh-b3-490, into: side-r, at: [50, 247]}
   - {id: rf-sh-b3-870-l, hardware: rafix-20, drilling: manual, through: sh-b3-870, into: gable-2, at: [50, 247]}
   - {id: rf-sh-b3-870-r, hardware: rafix-20, drilling: manual, through: sh-b3-870, into: side-r, at: [50, 247]}
-  - {id: hg-door-b1-1, hardware: hinge-clip-110, variant: full, drilling: manual, door: door-b1-1, side: side-l, at: [182, 388]}
-  - {id: hg-door-b1-2, hardware: hinge-clip-110, variant: full, drilling: manual, door: door-b1-2, side: side-l, at: [592, 768]}
-  - {id: hg-door-b2-1, hardware: hinge-clip-110, variant: half, drilling: manual, door: door-b2-1, side: gable-1, at: [182, 388]}
-  - {id: hg-door-b2-2, hardware: hinge-clip-110, variant: half, drilling: manual, door: door-b2-2, side: gable-1, at: [592, 768]}
-  - {id: hg-door-b3-1, hardware: hinge-clip-110, variant: full, drilling: manual, door: door-b3-1, side: side-r, at: [182, 388]}
-  - {id: hg-door-b3-2, hardware: hinge-clip-110, variant: full, drilling: manual, door: door-b3-2, side: side-r, at: [592, 768]}
+  - {id: hg-door-b1-1, hardware: hinge-clip-110-free, variant: full, drilling: manual, door: door-b1-1, side: side-l, at: [182, 388]}
+  - {id: hg-door-b1-2, hardware: hinge-clip-110-free, variant: full, drilling: manual, door: door-b1-2, side: side-l, at: [592, 768]}
+  - {id: hg-door-b2-1, hardware: hinge-clip-110-free, variant: half, drilling: manual, door: door-b2-1, side: gable-1, at: [182, 388]}
+  - {id: hg-door-b2-2, hardware: hinge-clip-110-free, variant: half, drilling: manual, door: door-b2-2, side: gable-1, at: [592, 768]}
+  - {id: hg-door-b3-1, hardware: hinge-clip-110-free, variant: full, drilling: manual, door: door-b3-1, side: side-r, at: [182, 388]}
+  - {id: hg-door-b3-2, hardware: hinge-clip-110-free, variant: full, drilling: manual, door: door-b3-2, side: side-r, at: [592, 768]}
   - {id: tipon, hardware: tip-on, drilling: none, quantity: 9}
 
 parts: []
