@@ -40,38 +40,10 @@ panels:
   width: 291
   height: 410
   grain: any
-  edge_banding: {edges: {2: eb-u750-1}, glue_type: long}
+  edge_banding: {edges: {1: eb-u750-1, 2: eb-u750-1, 3: eb-u750-1}, glue_type: long}   # front + bottom (seen in the plinth recess); top so the CSV can express it
   holes:
   - {face: inner, x: 254, y: 86, dia: 5, depth: 13, type: multi, count: 2, spacing: 32, direction: y, src: hg-d1}
   - {face: inner, x: 254, y: 292, dia: 5, depth: 13, type: multi, count: 2, spacing: 32, direction: y, src: hg-d1}
-  - face: outer
-    x: 50
-    y: 401.0
-    dia: 8
-    depth: through
-    type: multi
-    count: 3
-    spacing: 95.5
-    direction: x
-    src: cf-top-l
-  - face: outer
-    x: 50
-    y: 9.0
-    dia: 8
-    depth: through
-    type: multi
-    count: 3
-    spacing: 95.5
-    direction: x
-    src: cf-bot-l
-  - face: edge4
-    from: 50
-    dia: 4
-    depth: 35
-    type: multi
-    count: 2
-    spacing: 242
-    src: cf-back-l
   placement: {pos: [0, 0, 80]}
 
 - id: side-r
@@ -81,7 +53,7 @@ panels:
   width: 309
   height: 410
   grain: any
-  edge_banding: {edges: {4: eb-u750-1}, glue_type: long}
+  edge_banding: {edges: {1: eb-u750-1, 4: eb-u750-1, 3: eb-u750-1}, glue_type: long}   # front + bottom (seen in the plinth recess); top so the CSV can express it
   holes:
   - {face: inner, x: 50, y: 401, dia: 5, depth: 12, type: multi, count: 2, spacing: 191, direction: x, src: rf-top-r}
   - {face: inner, x: 50, y: 9, dia: 5, depth: 12, type: multi, count: 2, spacing: 191, direction: x, src: rf-bottom-r}
@@ -102,14 +74,6 @@ panels:
   - {face: inner, x: 1607.5, y: 50, dia: 20, depth: 14, type: multi, count: 2, spacing: 191, direction: y, src: rf-bottom-r}
   - {face: outer, x: 533, y: 50, dia: 8, depth: through, type: multi, count: 3, spacing: 95.5, direction: y, src: cf-gable-1-bot}
   - {face: outer, x: 1084, y: 50, dia: 8, depth: through, type: multi, count: 3, spacing: 95.5, direction: y, src: cf-gable-2-bot}
-  - face: edge4
-    from: 50
-    dia: 4
-    depth: 35
-    type: multi
-    count: 3
-    spacing: 95.5
-    src: cf-bot-l
   placement: {pos: [18, 0, 80]}
 
 - id: top
@@ -124,14 +88,6 @@ panels:
   - {face: outer, x: 1607.5, y: 50, dia: 20, depth: 14, type: multi, count: 2, spacing: 191, direction: y, src: rf-top-r}
   - {face: inner, x: 533, y: 50, dia: 8, depth: through, type: multi, count: 3, spacing: 95.5, direction: y, src: cf-gable-1-top}
   - {face: inner, x: 1084, y: 50, dia: 8, depth: through, type: multi, count: 3, spacing: 95.5, direction: y, src: cf-gable-2-top}
-  - face: edge4
-    from: 50
-    dia: 4
-    depth: 35
-    type: multi
-    count: 3
-    spacing: 95.5
-    src: cf-top-l
   placement: {pos: [18, 0, 472]}
 
 - id: back
@@ -146,16 +102,6 @@ panels:
   - {face: outer, x: 1084, y: 80, dia: 8, depth: through, type: multi, count: 2, spacing: 200, direction: y, src: cf-back-gable-1}
   - {face: outer, x: 533, y: 80, dia: 8, depth: through, type: multi, count: 2, spacing: 200, direction: y, src: cf-back-gable-2}
   - {face: inner, x: 9.5, y: 80, dia: 20, depth: 14, type: multi, count: 2, spacing: 200, direction: y, src: rf-back-r}
-  - face: outer
-    x: 1626.0
-    y: 50
-    dia: 8
-    depth: through
-    type: multi
-    count: 2
-    spacing: 242
-    direction: y
-    src: cf-back-l
   placement: {pos: [0, 291, 80]}
 
 - id: gable-1

@@ -317,6 +317,7 @@ panels:
 
 assembly:
   fittings:
+  - {id: part-br, hardware: angle-bracket-40, drilling: none, quantity: 1}   # assembly step 3: partition top to the back wall
   # rafix: `through` = the panel with the Ø20 housing, `into` = the panel with the Ø5 bolt
   - {id: rf-l, hardware: rafix-20, drilling: manual, through: hinge-l, into: outer-l, at: [100, 657, 1214, 1771, 2328]}
   - {id: rf-r, hardware: rafix-20, drilling: manual, through: hinge-r, into: outer-r, at: [100, 657, 1214, 1771, 2328]}

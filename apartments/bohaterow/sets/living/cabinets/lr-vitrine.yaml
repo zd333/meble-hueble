@@ -50,10 +50,6 @@ panels:
   - {face: inner, x: 68, y: 1921, dia: 5, depth: 12, type: multi, count: 2, spacing: 182, direction: x, src: rf-sh-2010-l}
   - {face: inner, x: 263, y: 86, dia: 5, depth: 13, type: multi, count: 2, spacing: 32, direction: y, src: hg-door-l}
   - {face: inner, x: 263, y: 292, dia: 5, depth: 13, type: multi, count: 2, spacing: 32, direction: y, src: hg-door-l}
-  - {face: inner, x: 263, y: 1256, dia: 5, depth: 13, type: multi, count: 2, spacing: 32, direction: y, src: hg-glass-1l}
-  - {face: inner, x: 263, y: 1812, dia: 5, depth: 13, type: multi, count: 2, spacing: 32, direction: y, src: hg-glass-1l}
-  - {face: inner, x: 263, y: 2016, dia: 5, depth: 13, type: multi, count: 2, spacing: 32, direction: y, src: hg-glass-2l}
-  - {face: inner, x: 263, y: 2192, dia: 5, depth: 13, type: multi, count: 2, spacing: 32, direction: y, src: hg-glass-2l}
   - {face: outer, x: 9, y: 100, dia: 8, depth: through, type: multi, count: 3, spacing: 510, direction: y, src: cf-backlo-l}
   - {face: inner, x: 9, y: 1320, dia: 5, depth: 12, type: multi, count: 2, spacing: 800, direction: y, src: rf-backhi-l}
   - face: outer
@@ -83,10 +79,6 @@ panels:
   - {face: inner, x: 50, y: 1921, dia: 5, depth: 12, type: multi, count: 2, spacing: 182, direction: x, src: rf-sh-2010-r}
   - {face: inner, x: 37, y: 86, dia: 5, depth: 13, type: multi, count: 2, spacing: 32, direction: y, src: hg-door-r}
   - {face: inner, x: 37, y: 292, dia: 5, depth: 13, type: multi, count: 2, spacing: 32, direction: y, src: hg-door-r}
-  - {face: inner, x: 37, y: 1256, dia: 5, depth: 13, type: multi, count: 2, spacing: 32, direction: y, src: hg-glass-1r}
-  - {face: inner, x: 37, y: 1812, dia: 5, depth: 13, type: multi, count: 2, spacing: 32, direction: y, src: hg-glass-1r}
-  - {face: inner, x: 37, y: 2016, dia: 5, depth: 13, type: multi, count: 2, spacing: 32, direction: y, src: hg-glass-2r}
-  - {face: inner, x: 37, y: 2192, dia: 5, depth: 13, type: multi, count: 2, spacing: 32, direction: y, src: hg-glass-2r}
   - {face: outer, x: 291, y: 100, dia: 8, depth: through, type: multi, count: 3, spacing: 510, direction: y, src: cf-backlo-r}
   - {face: outer, x: 291, y: 1220, dia: 8, depth: through, type: multi, count: 3, spacing: 510, direction: y, src: cf-backhi-r}
   - face: outer
@@ -322,6 +314,8 @@ panels:
 
 assembly:
   fittings:
+  # Glass-door hinge plates (hg-glass-*): drilled ON SITE by the owner once the Topal doors and their
+  # hinges are in hand — no supplier holes (2026-11-16).
   - {id: rf-top-l, hardware: rafix-20, drilling: manual, through: top, into: side-l, at: [50, 232]}
   - {id: cf-bot-l, hardware: confirmat-7x50, through: side-l, into: bottom, seam: {through_edge: 3, into_edge: 4}, at: [50, 150, 250]}
   - {id: cf-top-r, hardware: confirmat-7x50, through: side-r, into: top, seam: {through_edge: 1, into_edge: 2}, at: [50, 150, 250]}
@@ -344,10 +338,10 @@ assembly:
   - {id: rf-sh-2010-m, hardware: rafix-20, drilling: manual, through: sh-2010, into: back-hi, at: [432]}
   - {id: hg-door-l, hardware: hinge-clip-110-free, variant: full, drilling: manual, door: door-l, side: side-l, at: [182, 388]}
   - {id: hg-door-r, hardware: hinge-clip-110-free, variant: full, drilling: manual, door: door-r, side: side-r, at: [182, 388]}
-  - {id: hg-glass-1l, hardware: hinge-alu-frame, variant: full, drilling: manual, door: glass-1l, side: side-l, at: [1352, 1908]}
-  - {id: hg-glass-1r, hardware: hinge-alu-frame, variant: full, drilling: manual, door: glass-1r, side: side-r, at: [1352, 1908]}
-  - {id: hg-glass-2l, hardware: hinge-alu-frame, variant: full, drilling: manual, door: glass-2l, side: side-l, at: [2112, 2288]}
-  - {id: hg-glass-2r, hardware: hinge-alu-frame, variant: full, drilling: manual, door: glass-2r, side: side-r, at: [2112, 2288]}
+  - {id: hg-glass-1l, hardware: hinge-alu-frame, variant: full, drilling: none, door: glass-1l, side: side-l, at: [1352, 1908]}
+  - {id: hg-glass-1r, hardware: hinge-alu-frame, variant: full, drilling: none, door: glass-1r, side: side-r, at: [1352, 1908]}
+  - {id: hg-glass-2l, hardware: hinge-alu-frame, variant: full, drilling: none, door: glass-2l, side: side-l, at: [2112, 2288]}
+  - {id: hg-glass-2r, hardware: hinge-alu-frame, variant: full, drilling: none, door: glass-2r, side: side-r, at: [2112, 2288]}
   - {id: tipon, hardware: tip-on, drilling: none, quantity: 6}
 
 parts: []

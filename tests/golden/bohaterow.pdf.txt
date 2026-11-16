@@ -61,15 +61,15 @@ P54. ew-wardrobe / Door lower left 506×1860 mm ×1                        →
 P55. ew-wardrobe / Door lower right 506×1860 mm ×1                       →
 P56. ew-wardrobe / Door upper left 506×554 mm ×1                         →
 P57. ew-wardrobe / Door upper right 506×554 mm ×1                        →
-P58. ew-base / Left side (top-wall end) 359×932 mm ×1                    →
-P59. ew-base / Middle gable (shared) 359×932 mm ×1                       →
-P60. ew-base / Right side (bedroom end) 359×932 mm ×1                    →
-P61. ew-base / Boot bay roof, corner 524×359 mm ×1                       →
-P62. ew-base / Boot bay roof, low 502×359 mm ×1                          →
-P63. ew-base / Shoe shelf, corner 522×339 mm ×2                          →
-P64. ew-base / Shoe shelf, low 500×339 mm ×2                             →
+P58. ew-base / Left side (top-wall end) 362×932 mm ×1                    →
+P59. ew-base / Middle gable (shared) 344×932 mm ×1                       →
+P60. ew-base / Right side (bedroom end) 362×932 mm ×1                    →
+P61. ew-base / Boot bay roof, corner 524×344 mm ×1                       →
+P62. ew-base / Boot bay roof, low 502×344 mm ×1                          →
+P63. ew-base / Shoe shelf, corner 522×324 mm ×2                          →
+P64. ew-base / Shoe shelf, low 500×324 mm ×2                             →
 P65. ew-base / Top (niche floor + open surface) 1080×380 mm ×1           →
-P66. ew-base / Back (HDF) 1080×932 mm ×1                                 →
+P66. ew-base / Back 18 mm (inset) 1044×932 mm ×1                         →
 P67. ew-base / Door, corner 548×588 mm ×1                                →
 P68. ew-base / Door, low 526×588 mm ×1                                   →
 P69. ew-upper / Left side (top-wall end) 377×1500 mm ×1 · 1 notch(es)    →
@@ -2800,12 +2800,12 @@ it the other way up; that is expected, and the finished panel is identical eithe
 
                                                 3                                                                                             3
 
-                                            w 359                                                                                           w 359
+                                            w 362                                                                                           w 362
               Cabinet FRONT edge = left edge (4). Faces: outer = visible outside · inner = toward cavity (same x,y frame; face = drill side).
 
 Size & material
     width                              height                      thickness                qty                   grain
-    359 mm                             932 mm                      18 mm                    1                     0 — any
+    362 mm                             932 mm                      18 mm                    1                     0 — any
     board: Egger Szary Taupe U750 ST9
 
 Edge banding · covering: long edges (editor: kryjące długie)
@@ -2821,69 +2821,71 @@ Drilling — edge
 
 Drilling — surface
     face              x                             y                  Ø            depth                  type
-    inner             322                           217                5            13 mm                  multi ×2 @ 190mm y
+    inner             307                           217                5            13 mm                  multi ×2 @ 190mm y
     inner             37                            217                5            13 mm                  multi ×2 @ 190mm y
-    outer             50.0                          581                8            through                multi ×3 @ 129.5mm x
+    outer             50                            581                8            through                multi ×3 @ 122mm x
     inner             50                            9.5                20           14 mm                  multi ×2 @ 259mm x
+    outer             353                           100                8            through                multi ×3 @ 366mm y
 
 
 
 
                                                                        meble · ew-base · panel sheet P58
-P59. Middle gable (shared)                                               Entryway — base (boots, shoes, niche floor, open surface) · ew-base/gable
+P59. Middle gable (shared)                                           Entryway — base (boots, shoes, niche floor, open surface) · ew-base/gable
 
 /!\ SHOWN ROTATED 180° FROM THE DESIGN FRAME — TYPE IT EXACTLY AS DRAWN BELOW.
 The meble.pl CSV import can only ever put a single edge band on edge 3 or edge 4, so this panel is
 described from the opposite corner to make its banding expressible. The YAML and the 3D viewer show
 it the other way up; that is expected, and the finished panel is identical either way.
-                         OUTER · editor: przód (front)                                                                          INNER · editor: tył (back)
+                         OUTER · editor: przód (front)                                                                  INNER · editor: tył (back)
 
-                                              1                                                                                             1
-
-
-
-
-                         h 932                                                                                          h 932
-                                     4                    2                                                                        4                 2
+                                          1                                                                                         1
 
 
 
 
-                                              3                                                                                             3
+                         h 932                                                                                      h 932
+                                 4                       2                                                                  4                2
 
-                                            w 359                                                                                         w 359
-                                         Faces: outer = visible outside · inner = toward cavity (same x,y frame; face = drill side).
+
+
+
+                                          3                                                                                         3
+
+                                        w 344                                                                                     w 344
+                                     Faces: outer = visible outside · inner = toward cavity (same x,y frame; face = drill side).
 
 Size & material
-    width                            height                      thickness                qty                   grain
-    359 mm                           932 mm                      18 mm                    1                     0 — any
+    width                        height                      thickness                qty                   grain
+    344 mm                       932 mm                      18 mm                    1                     0 — any
     board: Egger Szary Taupe U750 ST9
 
 Edge banding · covering: long edges (editor: kryjące długie)
-    edge                         banded                 band model                                        thick.
-    1 top                        yes                    ABS Szary Taupe U750 ST9 2mm                      2 mm
-    2 right                      —
-    3 bottom                     yes                    ABS Szary Taupe U750 ST9 1mm                      1 mm
-    4 left                       yes                    ABS Szary Taupe U750 ST9 2mm                      2 mm
+    edge                     banded                 band model                                        thick.
+    1 top                    yes                    ABS Szary Taupe U750 ST9 2mm                      2 mm
+    2 right                  —
+    3 bottom                 yes                    ABS Szary Taupe U750 ST9 1mm                      1 mm
+    4 left                   yes                    ABS Szary Taupe U750 ST9 2mm                      2 mm
 
 
 Drilling — edge
-    — none —
+    edge                     from                    Ø           depth                type
+    2 right                  282 mm                  4           35 mm                multi ×2 @ 500mm
 
 Drilling — surface
-    face            x                             y                  Ø            depth                  type
-    outer           322                           217                5            through                multi ×2 @ 190mm y
-    outer           37                            217                5            through                multi ×2 @ 190mm y
-    outer           37                            118                5            13 mm                  multi ×2 @ 388mm y
-    outer           37                            86                 5            13 mm                  multi ×2 @ 388mm y
-    outer           109                           581                5            12 mm                  multi ×2 @ 200mm x
-    inner           50                            581                5            12 mm                  multi ×2 @ 200mm x
-    inner           50                            9.5                20           14 mm                  multi ×2 @ 259mm x
+    face            x                         y                  Ø            depth                  type
+    outer           307                       217                5            through                multi ×2 @ 190mm y
+    outer           37                        217                5            through                multi ×2 @ 190mm y
+    outer           37                        118                5            13 mm                  multi ×2 @ 388mm y
+    outer           37                        86                 5            13 mm                  multi ×2 @ 388mm y
+    outer           94                        581                5            12 mm                  multi ×2 @ 200mm x
+    inner           50                        581                5            12 mm                  multi ×2 @ 185mm x
+    inner           50                        9.5                20           14 mm                  multi ×2 @ 259mm x
 
 
 
 
-                                                                     meble · ew-base · panel sheet P59
+                                                                 meble · ew-base · panel sheet P59
 P60. Right side (bedroom end)Entryway — base (boots, shoes, niche floor, open surface) · ew-base/side-r
 
                           OUTER · editor: przód (front)                                                                        INNER · editor: tył (back)
@@ -2901,12 +2903,12 @@ Drilling — surface
 
                                                3                                                                                           3
 
-                                           w 359                                                                                         w 359
+                                           w 362                                                                                         w 362
              Cabinet FRONT edge = left edge (4). Faces: outer = visible outside · inner = toward cavity (same x,y frame; face = drill side).
 
 Size & material
    width                              height                    thickness                qty                   grain
-   359 mm                             932 mm                    18 mm                    1                     0 — any
+   362 mm                             932 mm                    18 mm                    1                     0 — any
    board: Egger Szary Taupe U750 ST9
 
 Edge banding · covering: long edges (editor: kryjące długie)
@@ -2923,17 +2925,18 @@ Drilling — edge
 Drilling — surface
    face              x                             y                Ø            depth                  type
    inner             37                            525              5            13 mm                  multi ×2 @ 190mm y
-   inner             322                           525              5            13 mm                  multi ×2 @ 190mm y
+   inner             307                           525              5            13 mm                  multi ×2 @ 190mm y
    inner             37                            426              5            13 mm                  multi ×2 @ 388mm y
    inner             37                            458              5            13 mm                  multi ×2 @ 388mm y
-   inner             50                            351              5            12 mm                  multi ×2 @ 259mm x
+   inner             50                            351              5            12 mm                  multi ×2 @ 244mm x
+   inner             353                           150              5            12 mm                  multi ×2 @ 500mm y
    inner             50                            922.5            20           14 mm                  multi ×2 @ 259mm x
 
 
 
 
                                                                     meble · ew-base · panel sheet P60
-P61. Boot bay roof, corner                                      Entryway — base (boots, shoes, niche floor, open surface) · ew-base/roof-l
+P61. Boot bay roof, corner                                       Entryway — base (boots, shoes, niche floor, open surface) · ew-base/roof-l
 
 /!\ SHOWN ROTATED 180° FROM THE DESIGN FRAME — TYPE IT EXACTLY AS DRAWN BELOW.
 The meble.pl CSV import can only ever put a single edge band on edge 3 or edge 4, so this panel is
@@ -2946,7 +2949,7 @@ it the other way up; that is expected, and the finished panel is identical eithe
 
 
 
-   h 359                                                                                 h 359
+   h 344                                                                                 h 344
            4                                                          2                          4                                                 2
 
 
@@ -2958,25 +2961,25 @@ it the other way up; that is expected, and the finished panel is identical eithe
                                  Faces: outer = visible outside · inner = toward cavity (same x,y frame; face = drill side).
 
 Size & material
-     width                    height                    thickness                 qty                       grain
-     524 mm                   359 mm                    18 mm                     1                         0 — any
+     width                    height                     thickness                qty                       grain
+     524 mm                   344 mm                     18 mm                    1                         0 — any
      board: Egger Szary Taupe U750 ST9
 
 Edge banding · covering: long edges (editor: kryjące długie)
-     edge                 banded               band model                                             thick.
+     edge                 banded                band model                                            thick.
      1 top                —
      2 right              —
-     3 bottom             yes                  ABS Szary Taupe U750 ST9 2mm                           2 mm
+     3 bottom             yes                   ABS Szary Taupe U750 ST9 2mm                          2 mm
      4 left               —
 
 
 Drilling — edge
-     edge                 from                   Ø          depth                 type
-     2 right              50.0 mm                4          35 mm                 multi ×3 @ 129.5mm
+     edge                 from                   Ø           depth                type
+     2 right              50 mm                  4           35 mm                multi ×3 @ 122mm
 
 Drilling — surface
-     face           x                      y                Ø             depth                      type
-     inner          9.5                    109              20            14 mm                      multi ×2 @ 200mm y
+     face           x                      y                 Ø            depth                      type
+     inner          9.5                    94                20           14 mm                      multi ×2 @ 200mm y
 
 
 
@@ -2995,7 +2998,7 @@ it the other way up; that is expected, and the finished panel is identical eithe
 
 
 
-   h 359                                                                                h 359
+   h 344                                                                                h 344
            4                                                          2                         4                                                 2
 
 
@@ -3008,7 +3011,7 @@ it the other way up; that is expected, and the finished panel is identical eithe
 
 Size & material
      width                    height                     thickness                qty                      grain
-     502 mm                   359 mm                     18 mm                    1                        0 — any
+     502 mm                   344 mm                     18 mm                    1                        0 — any
      board: Egger Szary Taupe U750 ST9
 
 Edge banding · covering: long edges (editor: kryjące długie)
@@ -3024,8 +3027,8 @@ Drilling — edge
 
 Drilling — surface
      face           x                      y                 Ø            depth                     type
-     inner          492.5                  50                20           14 mm                     multi ×2 @ 200mm y
-     inner          9.5                    50                20           14 mm                     multi ×2 @ 259mm y
+     inner          492.5                  50                20           14 mm                     multi ×2 @ 185mm y
+     inner          9.5                    50                20           14 mm                     multi ×2 @ 244mm y
 
 
 
@@ -3044,7 +3047,7 @@ it the other way up; that is expected, and the finished panel is identical eithe
 
 
 
-   h 339                                                                                h 339
+   h 324                                                                                h 324
            4                                                            2                       4                                                  2
 
 
@@ -3057,7 +3060,7 @@ it the other way up; that is expected, and the finished panel is identical eithe
 
 Size & material
      width                        height                    thickness             qty                  grain
-     522 mm                       339 mm                    18 mm                 2                    0 — any
+     522 mm                       324 mm                    18 mm                 2                    0 — any
      board: Egger Szary Taupe U750 ST9
 
 Edge banding · covering: long edges (editor: kryjące długie)
@@ -3091,7 +3094,7 @@ it the other way up; that is expected, and the finished panel is identical eithe
 
 
 
-   h 339                                                                                h 339
+   h 324                                                                                h 324
            4                                                            2                       4                                                  2
 
 
@@ -3104,7 +3107,7 @@ it the other way up; that is expected, and the finished panel is identical eithe
 
 Size & material
      width                        height                    thickness             qty                  grain
-     500 mm                       339 mm                    18 mm                 2                    0 — any
+     500 mm                       324 mm                    18 mm                 2                    0 — any
      board: Egger Szary Taupe U750 ST9
 
 Edge banding · covering: long edges (editor: kryjące długie)
@@ -3178,50 +3181,53 @@ Drilling — surface
 
 
                                                                   meble · ew-base · panel sheet P65
-P66. Back (HDF)                                             Entryway — base (boots, shoes, niche floor, open surface) · ew-base/back
+P66. Back 18 mm (inset)                                        Entryway — base (boots, shoes, niche floor, open surface) · ew-base/back
 
 
-                     OUTER · editor: przód (front)                                                           INNER · editor: tył (back)
+                      OUTER · editor: przód (front)                                                                 INNER · editor: tył (back)
 
-                                   1                                                                                       1
-
-
-
-
-   h 932                                                                            h 932
-            4                                                    2                          4                                             2
+                                     1                                                                                          1
 
 
 
 
-                                   3                                                                                       3
+    h 932                                                                              h 932
+            4                                                     2                            4                                                 2
 
-                                 w 1080                                                                               w 1080
-                             Faces: outer = visible outside · inner = toward cavity (same x,y frame; face = drill side).
+
+
+
+                                     3                                                                                          3
+
+                                  w 1044                                                                                     w 1044
+                               Faces: outer = visible outside · inner = toward cavity (same x,y frame; face = drill side).
 
 Size & material
-   width                  height                     thickness                qty                  grain
-   1080 mm                932 mm                     3 mm                     1                    0 — any
-   board: White HDF 3mm (back)
+   width                    height                    thickness                 qty                       grain
+   1044 mm                  932 mm                    18 mm                     1                         0 — any
+   board: Egger Szary Taupe U750 ST9
 
 Edge banding · covering: long edges (editor: kryjące długie)
-   edge               banded              band model                                            thick.
-   1 top              —
-   2 right            —
-   3 bottom           —
-   4 left             —
+   edge                 banded               band model                                             thick.
+   1 top                —
+   2 right              —
+   3 bottom             —
+   4 left               —
 
 
 Drilling — edge
-   — none —
+   edge                 from                   Ø          depth                 type
+   2 right              100 mm                 4          35 mm                 multi ×3 @ 366mm
 
 Drilling — surface
-   — none —
+   face           x                      y                Ø             depth                      type
+   outer          511                    150              8             through                    multi ×2 @ 500mm y
+   inner          9.5                    150              20            14 mm                      multi ×2 @ 500mm y
 
 
 
 
-                                                         meble · ew-base · panel sheet P66
+                                                           meble · ew-base · panel sheet P66
 P67. Door, corner                                                Entryway — base (boots, shoes, niche floor, open surface) · ew-base/door-l
 
 
@@ -4027,9 +4033,9 @@ Size & material
 
 Edge banding · covering: long edges (editor: kryjące długie)
     edge                       banded                 band model                                          thick.
-    1 top                      —
+    1 top                      yes                    ABS Szary Taupe U750 ST9 1mm                        1 mm
     2 right                    —
-    3 bottom                   —
+    3 bottom                   yes                    ABS Szary Taupe U750 ST9 1mm                        1 mm
     4 left                     yes                    ABS Szary Taupe U750 ST9 1mm                        1 mm
 
 
@@ -4075,9 +4081,9 @@ Size & material
 
 Edge banding · covering: long edges (editor: kryjące długie)
    edge                      banded                 band model                                           thick.
-   1 top                     —
+   1 top                     yes                    ABS Szary Taupe U750 ST9 1mm                         1 mm
    2 right                   —
-   3 bottom                  —
+   3 bottom                  yes                    ABS Szary Taupe U750 ST9 1mm                         1 mm
    4 left                    yes                    ABS Szary Taupe U750 ST9 1mm                         1 mm
 
 
@@ -4420,58 +4426,55 @@ Drilling — surface
 
 
                                                            meble · lr-bench-1 · panel sheet P92
-P93. Left side                                                                                            Living — window bench unit 2 · lr-bench-2/side-l
+P93. Left side                                                                                          Living — window bench unit 2 · lr-bench-2/side-l
 
 /!\ SHOWN ROTATED 180° FROM THE DESIGN FRAME — TYPE IT EXACTLY AS DRAWN BELOW.
 The meble.pl CSV import can only ever put a single edge band on edge 3 or edge 4, so this panel is
 described from the opposite corner to make its banding expressible. The YAML and the 3D viewer show
 it the other way up; that is expected, and the finished panel is identical either way.
-                             OUTER · editor: przód (front)                                                              INNER · editor: tył (back)
+                             OUTER · editor: przód (front)                                                            INNER · editor: tył (back)
 
-                                            1                                                                                       1
-
-
-
-
-                h 410                                                                                       h 410
-                        4                                      2                                                    4                                2
+                                           1                                                                                      1
 
 
 
 
-                                            3                                                                                       3
+                h 410                                                                                     h 410
+                        4                                    2                                                    4                                2
 
-                                         w 291                                                                                    w 291
+
+
+
+                                           3                                                                                      3
+
+                                         w 291                                                                                  w 291
               Cabinet FRONT edge = left edge (4). Faces: outer = visible outside · inner = toward cavity (same x,y frame; face = drill side).
 
 Size & material
-    width                          height                      thickness                 qty                  grain
-    291 mm                         410 mm                      18 mm                     1                    0 — any
+    width                         height                     thickness                 qty                  grain
+    291 mm                        410 mm                     18 mm                     1                    0 — any
     board: Egger Szary Taupe U750 ST9
 
 Edge banding · covering: long edges (editor: kryjące długie)
-    edge                       banded                 band model                                          thick.
-    1 top                      —
-    2 right                    —
-    3 bottom                   —
-    4 left                     yes                    ABS Szary Taupe U750 ST9 1mm                        1 mm
+    edge                      banded                band model                                          thick.
+    1 top                     yes                   ABS Szary Taupe U750 ST9 1mm                        1 mm
+    2 right                   —
+    3 bottom                  yes                   ABS Szary Taupe U750 ST9 1mm                        1 mm
+    4 left                    yes                   ABS Szary Taupe U750 ST9 1mm                        1 mm
 
 
 Drilling — edge
-    edge                       from                    Ø           depth                 type
-    2 right                    118 mm                  4           35 mm                 multi ×2 @ 242mm (auto)
+    — none —
 
 Drilling — surface
-    face                x                       y                  Ø             depth                type
-    inner               37                      292                5             13 mm                multi ×2 @ 32mm y
-    inner               37                      86                 5             13 mm                multi ×2 @ 32mm y
-    outer               50.0                    9.0                8             through              multi ×3 @ 95.5mm x (auto)
-    outer               50.0                    401.0              8             through              multi ×3 @ 95.5mm x (auto)
+    face                x                      y                 Ø             depth                type
+    inner               37                     292               5             13 mm                multi ×2 @ 32mm y
+    inner               37                     86                5             13 mm                multi ×2 @ 32mm y
 
 
 
 
-                                                                   meble · lr-bench-2 · panel sheet P93
+                                                                 meble · lr-bench-2 · panel sheet P93
 P94. Right side                                                                                           Living — window bench unit 2 · lr-bench-2/side-r
 
 
@@ -4500,9 +4503,9 @@ Size & material
 
 Edge banding · covering: long edges (editor: kryjące długie)
    edge                         banded                band model                                           thick.
-   1 top                        —
+   1 top                        yes                   ABS Szary Taupe U750 ST9 1mm                         1 mm
    2 right                      —
-   3 bottom                     —
+   3 bottom                     yes                   ABS Szary Taupe U750 ST9 1mm                         1 mm
    4 left                       yes                   ABS Szary Taupe U750 ST9 1mm                         1 mm
 
 
@@ -4521,72 +4524,27 @@ Drilling — surface
 
 
                                                                    meble · lr-bench-2 · panel sheet P94
-P95. Bottom                                                                                                Living — window bench unit 2 · lr-bench-2/bottom
+P95. Bottom                                                                                               Living — window bench unit 2 · lr-bench-2/bottom
 
 /!\ SHOWN ROTATED 180° FROM THE DESIGN FRAME — TYPE IT EXACTLY AS DRAWN BELOW.
 The meble.pl CSV import can only ever put a single edge band on edge 3 or edge 4, so this panel is
 described from the opposite corner to make its banding expressible. The YAML and the 3D viewer show
 it the other way up; that is expected, and the finished panel is identical either way.
-                             OUTER · editor: przód (front)                                                                  INNER · editor: tył (back)
+                             OUTER · editor: przód (front)                                                                 INNER · editor: tył (back)
 
-                                            1                                                                                           1
+                                            1                                                                                          1
 
-   h 291                                                                                       h 291
-           4                                                               2                           4                                                 2
+   h 291                                                                                      h 291
+           4                                                               2                          4                                                 2
 
-                                            3                                                                                           3
+                                            3                                                                                          3
 
-                                         w 1617                                                                                      w 1617
+                                        w 1617                                                                                      w 1617
                Cabinet FRONT edge = bottom edge (3). Faces: outer = visible outside · inner = toward cavity (same x,y frame; face = drill side).
 
 Size & material
-     width                         height                     thickness                 qty                       grain
-     1617 mm                       291 mm                     18 mm                     1                         0 — any
-     board: Egger Szary Taupe U750 ST9
-
-Edge banding · covering: long edges (editor: kryjące długie)
-     edge                      banded                band model                                              thick.
-     1 top                     —
-     2 right                   —
-     3 bottom                  yes                   ABS Szary Taupe U750 ST9 1mm                            1 mm
-     4 left                    —
-
-
-Drilling — edge
-     edge                      from                    Ø          depth                 type
-     2 right                   50.0 mm                 4          35 mm                 multi ×3 @ 95.5mm (auto)
-
-Drilling — surface
-     face                x                      y                 Ø             depth                      type
-     inner               9.5                    50                20            14 mm                      multi ×2 @ 191mm y
-     outer               1084                   50.0              8             through                    multi ×3 @ 95.5mm y
-     outer               533                    50.0              8             through                    multi ×3 @ 95.5mm y
-
-
-
-
-                                                                  meble · lr-bench-2 · panel sheet P95
-P96. Top                                                                                                     Living — window bench unit 2 · lr-bench-2/top
-
-/!\ SHOWN ROTATED 180° FROM THE DESIGN FRAME — TYPE IT EXACTLY AS DRAWN BELOW.
-The meble.pl CSV import can only ever put a single edge band on edge 3 or edge 4, so this panel is
-described from the opposite corner to make its banding expressible. The YAML and the 3D viewer show
-it the other way up; that is expected, and the finished panel is identical either way.
-                             OUTER · editor: przód (front)                                                                  INNER · editor: tył (back)
-
-                                            1                                                                                           1
-
-   h 291                                                                                       h 291
-           4                                                               2                           4                                                 2
-
-                                            3                                                                                           3
-
-                                         w 1617                                                                                      w 1617
-               Cabinet FRONT edge = bottom edge (3). Faces: outer = visible outside · inner = toward cavity (same x,y frame; face = drill side).
-
-Size & material
-     width                         height                     thickness                 qty                       grain
-     1617 mm                       291 mm                     18 mm                     1                         0 — any
+     width                         height                     thickness                 qty                      grain
+     1617 mm                       291 mm                     18 mm                     1                        0 — any
      board: Egger Szary Taupe U750 ST9
 
 Edge banding · covering: long edges (editor: kryjące długie)
@@ -4598,14 +4556,57 @@ Edge banding · covering: long edges (editor: kryjące długie)
 
 
 Drilling — edge
-     edge                      from                    Ø          depth                 type
-     2 right                   50.0 mm                 4          35 mm                 multi ×3 @ 95.5mm (auto)
+     — none —
 
 Drilling — surface
-     face                x                      y                 Ø             depth                      type
-     outer               9.5                    50                20            14 mm                      multi ×2 @ 191mm y
-     inner               1084                   50.0              8             through                    multi ×3 @ 95.5mm y
-     inner               533                    50.0              8             through                    multi ×3 @ 95.5mm y
+     face                x                      y                 Ø             depth                     type
+     inner               9.5                    50                20            14 mm                     multi ×2 @ 191mm y
+     outer               1084                   50.0              8             through                   multi ×3 @ 95.5mm y
+     outer               533                    50.0              8             through                   multi ×3 @ 95.5mm y
+
+
+
+
+                                                                  meble · lr-bench-2 · panel sheet P95
+P96. Top                                                                                                    Living — window bench unit 2 · lr-bench-2/top
+
+/!\ SHOWN ROTATED 180° FROM THE DESIGN FRAME — TYPE IT EXACTLY AS DRAWN BELOW.
+The meble.pl CSV import can only ever put a single edge band on edge 3 or edge 4, so this panel is
+described from the opposite corner to make its banding expressible. The YAML and the 3D viewer show
+it the other way up; that is expected, and the finished panel is identical either way.
+                             OUTER · editor: przód (front)                                                                 INNER · editor: tył (back)
+
+                                            1                                                                                          1
+
+   h 291                                                                                      h 291
+           4                                                               2                          4                                                 2
+
+                                            3                                                                                          3
+
+                                        w 1617                                                                                      w 1617
+               Cabinet FRONT edge = bottom edge (3). Faces: outer = visible outside · inner = toward cavity (same x,y frame; face = drill side).
+
+Size & material
+     width                         height                     thickness                 qty                      grain
+     1617 mm                       291 mm                     18 mm                     1                        0 — any
+     board: Egger Szary Taupe U750 ST9
+
+Edge banding · covering: long edges (editor: kryjące długie)
+     edge                      banded                band model                                            thick.
+     1 top                     —
+     2 right                   —
+     3 bottom                  yes                   ABS Szary Taupe U750 ST9 1mm                          1 mm
+     4 left                    —
+
+
+Drilling — edge
+     — none —
+
+Drilling — surface
+     face                x                      y                 Ø             depth                     type
+     outer               9.5                    50                20            14 mm                     multi ×2 @ 191mm y
+     inner               1084                   50.0              8             through                   multi ×3 @ 95.5mm y
+     inner               533                    50.0              8             through                   multi ×3 @ 95.5mm y
 
 
 
@@ -4650,7 +4651,6 @@ Drilling — surface
      outer          551                    62                8             through                   multi ×2 @ 200mm y
      outer          1102                   62                8             through                   multi ×2 @ 200mm y
      inner          1625.5                 62                20            14 mm                     multi ×2 @ 200mm y
-     outer          9.0                    50                8             through                   multi ×2 @ 242mm y (auto)
 
 
 
@@ -5055,14 +5055,9 @@ Drilling — edge
 
 Drilling — surface
     face              x                            y                  Ø            depth                    type
-    inner             37                           1923               5            13 mm                    multi ×2 @ 208mm x
     inner             50                           1529               5            12 mm                    multi ×2 @ 182mm x
     inner             50                           1149               5            12 mm                    multi ×2 @ 182mm x
     inner             50                           389                5            12 mm                    multi ×2 @ 182mm x
-    inner             37                           1022               5            13 mm                    multi ×2 @ 32mm y
-    inner             37                           466                5            13 mm                    multi ×2 @ 32mm y
-    inner             37                           262                5            13 mm                    multi ×2 @ 32mm y
-    inner             37                           86                 5            13 mm                    multi ×2 @ 32mm y
     outer             291.0                        240                8            through                  multi ×5 @ 480mm y
     outer             50                           9.0                8            through                  multi ×3 @ 100mm x (auto)
     outer             50                           2301.0             8            through                  multi ×3 @ 100mm x (auto)
@@ -5110,7 +5105,6 @@ Drilling — edge
 
 Drilling — surface
    face              x                            y                  Ø            depth                    type
-   inner             37                           387                5            13 mm                    multi ×2 @ 208mm x
    inner             50                           781                5            12 mm                    multi ×2 @ 182mm x
    inner             50                           1161               5            12 mm                    multi ×2 @ 182mm x
    inner             50                           1921               5            12 mm                    multi ×2 @ 182mm x
@@ -5500,67 +5494,63 @@ Drilling — surface
 
 
                                                              meble · lr-tower · panel sheet P115
-P116. Left side                                                                                               Living — vitrine (books + glass) · lr-vitrine/side-l
+P116. Left side                                                                                              Living — vitrine (books + glass) · lr-vitrine/side-l
 
 /!\ SHOWN ROTATED 180° FROM THE DESIGN FRAME — TYPE IT EXACTLY AS DRAWN BELOW.
 The meble.pl CSV import can only ever put a single edge band on edge 3 or edge 4, so this panel is
 described from the opposite corner to make its banding expressible. The YAML and the 3D viewer show
 it the other way up; that is expected, and the finished panel is identical either way.
-                           OUTER · editor: przód (front)                                                                      INNER · editor: tył (back)
+                           OUTER · editor: przód (front)                                                                     INNER · editor: tył (back)
 
-                                               1                                                                                               1
-
-
-
-
-                                  h 2310                                                                                          h 2310
-                                           4       2                                                                                       4       2
+                                               1                                                                                              1
 
 
 
 
-                                               3                                                                                               3
+                                  h 2310                                                                                         h 2310
+                                           4       2                                                                                      4       2
 
-                                           w 300                                                                                           w 300
+
+
+
+                                               3                                                                                              3
+
+                                           w 300                                                                                          w 300
               Cabinet FRONT edge = left edge (4). Faces: outer = visible outside · inner = toward cavity (same x,y frame; face = drill side).
 
 Size & material
-    width                       height                           thickness                 qty                      grain
-    300 mm                      2310 mm                          18 mm                     1                        0 — any
+    width                       height                          thickness                 qty                      grain
+    300 mm                      2310 mm                         18 mm                     1                        0 — any
     board: Egger Szary Taupe U750 ST9
 
 Edge banding · covering: long edges (editor: kryjące długie)
-    edge                    banded                      band model                                            thick.
-    1 top                   yes                         ABS Szary Taupe U750 ST9 1mm                          1 mm
+    edge                    banded                     band model                                            thick.
+    1 top                   yes                        ABS Szary Taupe U750 ST9 1mm                          1 mm
     2 right                 —
-    3 bottom                yes                         ABS Szary Taupe U750 ST9 1mm                          1 mm
-    4 left                  yes                         ABS Szary Taupe U750 ST9 1mm                          1 mm
+    3 bottom                yes                        ABS Szary Taupe U750 ST9 1mm                          1 mm
+    4 left                  yes                        ABS Szary Taupe U750 ST9 1mm                          1 mm
 
 
 Drilling — edge
     — none —
 
 Drilling — surface
-    face              x                            y                 Ø             depth                     type
-    inner             50                           9                 5             12 mm                     multi ×2 @ 182mm x
-    inner             50                           1909              5             12 mm                     multi ×2 @ 182mm x
-    inner             50                           1529              5             12 mm                     multi ×2 @ 182mm x
-    inner             50                           1149              5             12 mm                     multi ×2 @ 182mm x
-    inner             50                           389               5             12 mm                     multi ×2 @ 182mm x
-    inner             37                           2192              5             13 mm                     multi ×2 @ 32mm y
-    inner             37                           1986              5             13 mm                     multi ×2 @ 32mm y
-    inner             37                           1022              5             13 mm                     multi ×2 @ 32mm y
-    inner             37                           466               5             13 mm                     multi ×2 @ 32mm y
-    inner             37                           262               5             13 mm                     multi ×2 @ 32mm y
-    inner             37                           86                5             13 mm                     multi ×2 @ 32mm y
-    outer             291                          1190              8             through                   multi ×3 @ 510mm y
-    inner             291                          190               5             12 mm                     multi ×2 @ 800mm y
-    outer             50                           2301.0            8             through                   multi ×3 @ 100mm x (auto)
+    face              x                            y                Ø             depth                     type
+    inner             50                           9                5             12 mm                     multi ×2 @ 182mm x
+    inner             50                           1909             5             12 mm                     multi ×2 @ 182mm x
+    inner             50                           1529             5             12 mm                     multi ×2 @ 182mm x
+    inner             50                           1149             5             12 mm                     multi ×2 @ 182mm x
+    inner             50                           389              5             12 mm                     multi ×2 @ 182mm x
+    inner             37                           2192             5             13 mm                     multi ×2 @ 32mm y
+    inner             37                           1986             5             13 mm                     multi ×2 @ 32mm y
+    outer             291                          1190             8             through                   multi ×3 @ 510mm y
+    inner             291                          190              5             12 mm                     multi ×2 @ 800mm y
+    outer             50                           2301.0           8             through                   multi ×3 @ 100mm x (auto)
 
 
 
 
-                                                                     meble · lr-vitrine · panel sheet P116
+                                                                    meble · lr-vitrine · panel sheet P116
 P117. Right side                                                                                             Living — vitrine (books + glass) · lr-vitrine/side-r
 
 
@@ -5606,10 +5596,6 @@ Drilling — surface
    inner             50                           1921               5             12 mm                     multi ×2 @ 182mm x
    inner             37                           86                 5             13 mm                     multi ×2 @ 32mm y
    inner             37                           292                5             13 mm                     multi ×2 @ 32mm y
-   inner             37                           1256               5             13 mm                     multi ×2 @ 32mm y
-   inner             37                           1812               5             13 mm                     multi ×2 @ 32mm y
-   inner             37                           2016               5             13 mm                     multi ×2 @ 32mm y
-   inner             37                           2192               5             13 mm                     multi ×2 @ 32mm y
    outer             291                          100                8             through                   multi ×3 @ 510mm y
    outer             291                          1220               8             through                   multi ×3 @ 510mm y
    outer             50                           2301.0             8             through                   multi ×3 @ 100mm x (auto)
@@ -6126,9 +6112,9 @@ Size & material
 
 Edge banding · covering: long edges (editor: kryjące długie)
     edge                    banded                      band model                                             thick.
-    1 top                   —
+    1 top                   yes                         ABS Szary Taupe U750 ST9 1mm                           1 mm
     2 right                 —
-    3 bottom                —
+    3 bottom                yes                         ABS Szary Taupe U750 ST9 1mm                           1 mm
     4 left                  yes                         ABS Szary Taupe U750 ST9 1mm                           1 mm
 
 
@@ -6178,9 +6164,9 @@ Size & material
 
 Edge banding · covering: long edges (editor: kryjące długie)
    edge                    banded                        band model                                             thick.
-   1 top                   —
+   1 top                   yes                           ABS Szary Taupe U750 ST9 1mm                           1 mm
    2 right                 —
-   3 bottom                —
+   3 bottom                yes                           ABS Szary Taupe U750 ST9 1mm                           1 mm
    4 left                  yes                           ABS Szary Taupe U750 ST9 1mm                           1 mm
 
 
@@ -6277,14 +6263,14 @@ Edge banding · covering: long edges (editor: kryjące długie)
 
 
 Drilling — edge
-     edge                      from                    Ø          depth                    type
-     4 left                    50.0 mm                 4          35 mm                    multi ×3 @ 98.5mm (auto)
+     edge                      from                   Ø           depth                    type
+     4 left                    50.0 mm                4           35 mm                    multi ×3 @ 98.5mm (auto)
 
 Drilling — surface
      face                x                      y                 Ø                depth                      type
      outer               1754.5                 50                20               14 mm                      multi ×2 @ 197mm y
-     inner               1182                   50.0              8                through                    multi ×3 @ 98.5mm y
-     inner               582                    50.0              8                through                    multi ×3 @ 98.5mm y
+     outer               1182                   100               5                12 mm                      multi ×2 @ 147mm y
+     outer               582                    100               5                12 mm                      multi ×2 @ 147mm y
 
 
 
@@ -6326,11 +6312,11 @@ Edge banding · covering: long edges (editor: kryjące długie)
 
 Drilling — edge
    edge                 from                             Ø        depth                    type
-   1 top                50 mm                            4        35 mm                    multi ×3 @ 98.5mm
    3 bottom             50 mm                            4        35 mm                    multi ×3 @ 98.5mm
 
 Drilling — surface
    face           x                             y                 Ø                depth                   type
+   inner          100                           1124.5            20               14 mm                   multi ×2 @ 147mm x
    inner          50                            383               5                12 mm                   multi ×2 @ 197mm x
    inner          50                            763               5                12 mm                   multi ×2 @ 197mm x
    outer          80                            383               5                12 mm                   multi ×2 @ 137mm x
@@ -6380,11 +6366,11 @@ Edge banding · covering: long edges (editor: kryjące długie)
 
 Drilling — edge
    edge                 from                            Ø        depth                    type
-   1 top                50 mm                           4        35 mm                    multi ×3 @ 98.5mm
    3 bottom             50 mm                           4        35 mm                    multi ×3 @ 98.5mm
 
 Drilling — surface
    face           x                             y                Ø                depth                   type
+   inner          100                           1124.5           20               14 mm                   multi ×2 @ 147mm x
    inner          80                            383              5                12 mm                   multi ×2 @ 137mm x
    inner          80                            763              5                12 mm                   multi ×2 @ 137mm x
    outer          50                            383              5                12 mm                   multi ×2 @ 197mm x

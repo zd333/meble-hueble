@@ -25,7 +25,8 @@
 # (CLIP top BLUMOTION 95°, 79B9550): its 3 mm plate screws to the strip's back face, holes 21.5 from the
 # strip's door-side edge (Blum: "move standard mounting plate fixing positions 15.5 mm nearer the edge
 # of the blind corner"). The door opens toward the corner and parks against it. The strip is held on
-# side-l's front edge by 2 rafix (housing in side-l's inner face, bolt in the strip's back face) + glue.
+# side-l's front edge by 2 rafix (housing in side-l's inner face, bolt in the strip's back face). If that
+# proves too weak under the door, the owner stiffens it on site.
 # ===================================================================================================
 
 id: lr-bench-1
@@ -48,7 +49,7 @@ panels:
   width: 291
   height: 410
   grain: any
-  edge_banding: {edges: {2: eb-u750-1}, glue_type: long}
+  edge_banding: {edges: {1: eb-u750-1, 2: eb-u750-1, 3: eb-u750-1}, glue_type: long}   # front + bottom (seen in the plinth recess); top so the CSV can express it
   holes:
   - {face: inner, x: 281.5, y: 100, dia: 20, depth: 14, type: multi, count: 2, spacing: 200, direction: y, src: rf-strip}
   - face: outer
@@ -88,7 +89,7 @@ panels:
   width: 291
   height: 410
   grain: any
-  edge_banding: {edges: {4: eb-u750-1}, glue_type: long}
+  edge_banding: {edges: {1: eb-u750-1, 4: eb-u750-1, 3: eb-u750-1}, glue_type: long}   # front + bottom (seen in the plinth recess); top so the CSV can express it
   holes:
   - {face: inner, x: 37, y: 86, dia: 5, depth: 13, type: multi, count: 2, spacing: 32, direction: y, src: hg-door-r}
   - {face: inner, x: 37, y: 292, dia: 5, depth: 13, type: multi, count: 2, spacing: 32, direction: y, src: hg-door-r}

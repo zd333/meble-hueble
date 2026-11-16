@@ -11,7 +11,7 @@
 # Turned onto the left wall (rotation 90): local x 0 = the side toward the vitrine (world y −350),
 # x 350 = against the CONCRETE window wall (world y 0) — screw it to the concrete through side-r.
 # Rows: 80..490 HIDING PLACE (closed by the bench end in front and the vitrine beside it) under a LOOSE
-# lift-out shelf on 4 pins, with a loose insert on it so the niche floor is level with the seat
+# lift-out shelf on 4 plastic corner supports (screwed on site), with a loose insert on it so the niche floor is level with the seat
 # (508); 508..1250 two rows of books (fixed shelf at 870); 1250..2390 Topal glass
 # doors 756 + 376, hinged on the VITRINE side so they never swing over someone sitting on the bench.
 # Every fixed shelf on rafix-20 (spans 314 — no sag).
@@ -43,14 +43,9 @@ panels:
   grain: any
   edge_banding: {edges: {2: eb-u750-1, 1: eb-u750-1, 3: eb-u750-1}, glue_type: long}
   holes:
-  - {face: inner, x: 55, y: 387, dia: 5, depth: 13, type: multi, count: 2, spacing: 208, direction: x, src: pins-lid}
   - {face: inner, x: 68, y: 781, dia: 5, depth: 12, type: multi, count: 2, spacing: 182, direction: x, src: rf-sh-870-l}
   - {face: inner, x: 68, y: 1161, dia: 5, depth: 12, type: multi, count: 2, spacing: 182, direction: x, src: rf-sh-1250-l}
   - {face: inner, x: 68, y: 1921, dia: 5, depth: 12, type: multi, count: 2, spacing: 182, direction: x, src: rf-sh-2010-l}
-  - {face: inner, x: 263, y: 1256, dia: 5, depth: 13, type: multi, count: 2, spacing: 32, direction: y, src: hg-glass-1}
-  - {face: inner, x: 263, y: 1812, dia: 5, depth: 13, type: multi, count: 2, spacing: 32, direction: y, src: hg-glass-1}
-  - {face: inner, x: 263, y: 2016, dia: 5, depth: 13, type: multi, count: 2, spacing: 32, direction: y, src: hg-glass-2}
-  - {face: inner, x: 263, y: 2192, dia: 5, depth: 13, type: multi, count: 2, spacing: 32, direction: y, src: hg-glass-2}
   - face: outer
     x: 9.0
     y: 150
@@ -92,7 +87,6 @@ panels:
   grain: any
   edge_banding: {edges: {4: eb-u750-1, 1: eb-u750-1, 3: eb-u750-1}, glue_type: long}
   holes:
-  - {face: inner, x: 37, y: 387, dia: 5, depth: 13, type: multi, count: 2, spacing: 208, direction: x, src: pins-lid}
   - {face: inner, x: 50, y: 781, dia: 5, depth: 12, type: multi, count: 2, spacing: 182, direction: x, src: rf-sh-870-r}
   - {face: inner, x: 50, y: 1161, dia: 5, depth: 12, type: multi, count: 2, spacing: 182, direction: x, src: rf-sh-1250-r}
   - {face: inner, x: 50, y: 1921, dia: 5, depth: 12, type: multi, count: 2, spacing: 182, direction: x, src: rf-sh-2010-r}
@@ -298,21 +292,23 @@ panels:
 
 assembly:
   fittings:
+  # Glass-door hinge plates (hg-glass-*): drilled ON SITE by the owner once the Topal doors and their
+  # hinges are in hand — no supplier holes (2026-11-16).
   - {id: cf-top-l, hardware: confirmat-7x50, through: side-l, into: top, seam: {through_edge: 1, into_edge: 4}, at: [50, 150, 250]}
   - {id: cf-bot-l, hardware: confirmat-7x50, through: side-l, into: bottom, seam: {through_edge: 3, into_edge: 4}, at: [50, 150, 250]}
   - {id: cf-top-r, hardware: confirmat-7x50, through: side-r, into: top, seam: {through_edge: 1, into_edge: 2}, at: [50, 150, 250]}
   - {id: cf-bot-r, hardware: confirmat-7x50, through: side-r, into: bottom, seam: {through_edge: 3, into_edge: 2}, at: [50, 150, 250]}
   - {id: cf-back-l, hardware: confirmat-7x50, drilling: manual, through: side-l, into: back, seam: {through_edge: 4, into_edge: 2}, at: [150, 630, 1110, 1590, 2070]}   # side frame; the back starts 18 higher, so its edge holes run from 132
   - {id: cf-back-r, hardware: confirmat-7x50, drilling: manual, through: side-r, into: back, seam: {through_edge: 2, into_edge: 4}, at: [150, 630, 1110, 1590, 2070]}   # side frame; the back starts 18 higher, so its edge holes run from 132
-  - {id: pins-lid, hardware: shelf-pin-5, drilling: manual, at: [387], quantity: 4, shelves: [lid, insert]}
+  - {id: lid-corners, hardware: shelf-corner-support, drilling: none, quantity: 4, shelves: [lid, insert]}   # screwed on site; set the height so the insert is level with the seat (508)
   - {id: rf-sh-870-l, hardware: rafix-20, drilling: manual, through: sh-870, into: side-l, at: [50, 232]}
   - {id: rf-sh-870-r, hardware: rafix-20, drilling: manual, through: sh-870, into: side-r, at: [50, 232]}
   - {id: rf-sh-1250-l, hardware: rafix-20, drilling: manual, through: sh-1250, into: side-l, at: [50, 232]}
   - {id: rf-sh-1250-r, hardware: rafix-20, drilling: manual, through: sh-1250, into: side-r, at: [50, 232]}
   - {id: rf-sh-2010-l, hardware: rafix-20, drilling: manual, through: sh-2010, into: side-l, at: [50, 232]}
   - {id: rf-sh-2010-r, hardware: rafix-20, drilling: manual, through: sh-2010, into: side-r, at: [50, 232]}
-  - {id: hg-glass-1, hardware: hinge-alu-frame, variant: full, drilling: manual, door: glass-1, side: side-l, at: [1352, 1908]}
-  - {id: hg-glass-2, hardware: hinge-alu-frame, variant: full, drilling: manual, door: glass-2, side: side-l, at: [2112, 2288]}
+  - {id: hg-glass-1, hardware: hinge-alu-frame, variant: full, drilling: none, door: glass-1, side: side-l, at: [1352, 1908]}
+  - {id: hg-glass-2, hardware: hinge-alu-frame, variant: full, drilling: none, door: glass-2, side: side-l, at: [2112, 2288]}
   - {id: tipon, hardware: tip-on, drilling: none, quantity: 2}
 
 parts: []

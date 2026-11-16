@@ -130,8 +130,8 @@ def test_a_through_hole_that_is_not_a_pin_is_not_counted(proj):
 # ------------------------------------------------------------------ against the real designs
 
 EXPECTED = {
-    ("angle-bracket-40", None): 8,       # entryway: wall anchors (ew-base, ew-upper) + the two open shelves
-    ("confirmat-7x50", None): 200,
+    ("angle-bracket-40", None): 9,       # entryway: wall anchors (ew-base, ew-upper) + the two open shelves + ew-wardrobe partition
+    ("confirmat-7x50", None): 199,
     ("dowel-8x30", None): 4,             # entryway hall: ew-upper aligned on the corner base
     ("hinge-alu-frame", "full"): 12,     # living room: the Topal glass doors (plates only are ours)
     ("hinge-clip-110", "full"): 11,
@@ -145,8 +145,9 @@ EXPECTED = {
     ("leveler-glide", None): 6,          # entryway: ew-base stands on glides, no bottom panel
     ("plinth-corner", None): 3,
     ("plinth-leg", None): 30,
-    ("rafix-20", None): 138,
-    ("shelf-pin-5", None): 59,           # entryway hall: 2 shoe shelves × 4 pins in each base cabinet; +16 lr-wc-shelves
+    ("rafix-20", None): 144,
+    ("shelf-corner-support", None): 4,   # lr-tower hiding-place lid, screwed on site
+    ("shelf-pin-5", None): 55,           # entryway hall: 2 shoe shelves × 4 pins in each base cabinet; +16 lr-wc-shelves
     ("slide-bb-350", None): 2,
     ("tip-on", None): 17,
 }
@@ -208,8 +209,8 @@ def test_a_hinge_is_two_parts(proj):
 def test_each_hinge_variant_resolves_to_its_own_sku_plus_a_shared_plate(proj):
     full, _ = resolve_sourcing(proj, mk_line(HINGE_HW, "full", 7), vendor="centrum.meble.pl")
     half, _ = resolve_sourcing(proj, mk_line(HINGE_HW, "half", 3), vendor="centrum.meble.pl")
-    assert [b.sku for b in full] == ["71T3550", "173L6100"]
-    assert [b.sku for b in half] == ["71T3650", "173L6100"]
+    assert [b.sku for b in full] == ["71T3550", "173L8100"]
+    assert [b.sku for b in half] == ["71T3650", "173L8100"]
     # the plate fits all three overlays, so it is NOT variant-specific
     assert full[1].sku == half[1].sku
 
@@ -284,7 +285,7 @@ def test_every_sourced_price_in_the_library_is_dated(proj):
 
 def test_checked_dates_are_reported_for_the_sheet(proj):
     lines = [mk_line(HINGE_HW, "full", 7)]
-    assert price_checked_dates(proj, lines, vendor="centrum.meble.pl") == ["2026-08-18"]
+    assert price_checked_dates(proj, lines, vendor="centrum.meble.pl") == ["2026-08-18", "2026-11-13"]
 
 
 def test_stale_prices_are_flagged(proj):

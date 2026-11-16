@@ -126,11 +126,17 @@ hardware:
         note: "meble.pl files half overlay under `drzwi bliźniacze` (twin doors)"
       - vendor: centrum.meble.pl
         covers: [plate]
-        sku: 173L6100
-        name: "Blum prowadnik krzyżakowy CLIP, dyst. 0 mm, regul. wysokości, bez Euro"
-        price: 0.76
-        checked: 2026-08-18
-        note: "fits nakładane / bliźniacze / wpuszczane alike; h=0 unless you want to trim the gap"
+        sku: 173L8100
+        name: "Prowadnik krzyżakowy do zawiasu CLIP / dyst. 0 mm / wys. 8.5 mm / regul. wysokości / z Euro"
+        price: 1.21
+        checked: 2026-11-13
+        note: "fits nakładane / bliźniacze / wpuszczane alike. Euro screws for the Ø5 holes every design here drills (173L6100 is the chipboard-screw plate — wrong for Ø5 holes; corrected 2026-11-16)"
+      - vendor: centrum.meble.pl
+        covers: [hinge]
+        variant: inset
+        sku: 71T3750
+        name: "Blum CLIP top 110° wpuszczany, ze sprężyną, puszka na wkręty"
+        note: "part number from Blum's catalogue (inset, with spring, screw-on); price not checked at meble.pl"
       - vendor: centrum.meble.pl
         covers: [hinge]
         variant: full
@@ -223,6 +229,16 @@ hardware:
           name: "Prowadnik krzyżakowy do zawiasu CLIP / dyst. 3 mm / wys. 11.5 mm / regul. wysokości / z Euro", price: 1.43, checked: 2026-11-13,
           note: "shop p24620, Kod BLU173L8130: Ø5 bore, 11.5 deep min, 32 mm spacing" }
       # hinge 79B9550 (screw-on boss): NOT sold by centrum.meble.pl (checked 2026-11-13) — buy elsewhere.
+
+  - id: shelf-corner-support
+    type: shelf-pin
+    name: "Shelf support, plastic corner, screw-on"
+    # Screwed to the carcass on site (no supplier drilling) — for a loose lift-out panel whose height the
+    # owner sets by hand (lr-tower's hiding-place lid).
+    drill: {}
+    components:
+      - { id: item, name: "corner shelf support (wspornik półki, narożny) + screws" }
+    sourcing: []                                 # TODO SKU
 
   - id: slide-bb-350
     type: slide
