@@ -96,6 +96,7 @@
   <div class="group">
     <label class="row"><input type="checkbox" id="labels" /> Show all labels</label>
     <label class="row"><input type="checkbox" id="edges" checked /> Show outlines</label>
+    <span class="btn" id="removesel" title="or press Delete / Backspace">Remove selected</span>
     <span class="btn" id="showall">Show all panels</span>
   </div>
 
@@ -105,7 +106,7 @@
     </details>
   </div>
 </div>
-<div id="hint">drag = rotate · scroll = zoom · right-drag = pan · hover a panel for its size</div>
+<div id="hint">drag = rotate · scroll = zoom · right-drag = pan · hover a panel for its size · click a panel + Delete = remove it from the view</div>
 
 <script type="module">
 import * as THREE from 'three';
@@ -454,17 +455,37 @@ edgesEl.addEventListener('change', () => meshes.forEach(m => m.userData.edges.vi
 const raycaster = new THREE.Raycaster();
 const pointer = new THREE.Vector2();
 let hovered = null;
-renderer.domElement.addEventListener('pointermove', (e) => {
+let selected = null;   // presentation only: "remove" just hides the panel; Show all panels brings it back
+function paint(m) { if (m) m.material.emissive.setHex(m === selected ? 0x8a3c00 : m === hovered ? 0x16407a : 0x000000); }
+function pick(e) {
   pointer.x = (e.clientX / window.innerWidth) * 2 - 1;
   pointer.y = -(e.clientY / window.innerHeight) * 2 + 1;
   raycaster.setFromCamera(pointer, camera);
   const hits = raycaster.intersectObjects(meshes.filter(m => m.visible), false);
-  const hit = hits.length ? hits[0].object : null;
-  if (hit !== hovered) {
-    if (hovered) hovered.material.emissive.setHex(0x000000);
-    hovered = hit;
-    if (hovered) hovered.material.emissive.setHex(0x16407a);
-  }
+  return hits.length ? hits[0].object : null;
+}
+renderer.domElement.addEventListener('pointermove', (e) => {
+  const hit = pick(e);
+  if (hit !== hovered) { const old = hovered; hovered = hit; paint(old); paint(hovered); }
+});
+function select(m) { const old = selected; selected = m; paint(old); paint(selected); }
+let downAt = null;   // a click selects; a drag (orbit/pan) does not
+renderer.domElement.addEventListener('pointerdown', (e) => { downAt = [e.clientX, e.clientY]; });
+renderer.domElement.addEventListener('pointerup', (e) => {
+  if (e.button !== 0 || !downAt || Math.hypot(e.clientX - downAt[0], e.clientY - downAt[1]) > 4) return;
+  select(pick(e));
+});
+function removeSelected() {
+  if (!selected) return;
+  setVisible(selected, false);
+  if (hovered === selected) hovered = null;
+  select(null); syncRows();
+}
+document.getElementById('removesel').addEventListener('click', removeSelected);
+window.addEventListener('keydown', (e) => {
+  if (e.target.closest && e.target.closest('input, textarea')) return;
+  if (e.key === 'Delete' || e.key === 'Backspace') { e.preventDefault(); removeSelected(); }
+  if (e.key === 'Escape') select(null);
 });
 
 function updateLabels() {

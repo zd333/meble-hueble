@@ -9,12 +9,12 @@ boards:
     # was parked here to balance the decors (sink-vanity/rail-back) went home to u604-18. Kept defined —
     # like u727-18, h1334-18 and hdf-3 — because a board costs nothing until a panel references it.
     decor_code: W1100
-    texture: ST9                 # /!\ ST9, not the ST2 this project used before. ST9 is a matt finish
-                                 # with a DIRECTIONAL emboss, so two adjacent panels cut at 90° to each
-                                 # other catch the light differently. Same caveat as u604-18: on a
-                                 # visible run set `grain` explicitly instead of leaving it `any`.
+    texture: ST9                 # ST9, not the ST2 this project used before. ST9 = Egger "Smoothtouch
+                                 # Matt": a fine, velvety matt surface with NO direction (corrected
+                                 # 2026-11-13 — an earlier note here called it directional, unsourced;
+                                 # Egger's ST9 sheet says nothing of the kind, and the owner confirms).
     thickness: 18
-    grain_directional: false     # uni decor — no printed grain; the emboss is the only directional cue
+    grain_directional: false     # uni decor, non-directional texture: `grain: any` is fine
     color: "#F4F4F1"             # viewer approximation only
 
   - id: u727-18
@@ -49,8 +49,8 @@ boards:
     decor_code: U604
     texture: ST9
     thickness: 18
-    grain_directional: false     # uni decor — but ST9 has a directional emboss, so we still force
-                                 # orientation on the tall visible panels (grain: height)
+    grain_directional: false     # uni decor, non-directional ST9; the tall panels' `grain: height` is
+                                 # harmless (kept from the bathroom order) but not needed
     color: "#7D8471"             # viewer approximation of NCS S 5010-G30Y / RAL 7033
 
   - id: u899-18
@@ -68,8 +68,7 @@ boards:
     decor_code: U899
     texture: ST9
     thickness: 18
-    grain_directional: false     # uni decor. Same ST9 emboss caveat as the others, but every panel on
-                                 # this board is `grain: any` — none of them sits next to another in view.
+    grain_directional: false     # uni decor, non-directional ST9: `grain: any` is fine
     color: "#37332F"             # viewer approximation only
 
   - id: u750-18

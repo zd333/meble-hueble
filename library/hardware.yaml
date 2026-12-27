@@ -126,11 +126,17 @@ hardware:
         note: "meble.pl files half overlay under `drzwi bliźniacze` (twin doors)"
       - vendor: centrum.meble.pl
         covers: [plate]
-        sku: 173L6100
-        name: "Blum prowadnik krzyżakowy CLIP, dyst. 0 mm, regul. wysokości, bez Euro"
-        price: 0.76
-        checked: 2026-08-18
-        note: "fits nakładane / bliźniacze / wpuszczane alike; h=0 unless you want to trim the gap"
+        sku: 173L8100
+        name: "Prowadnik krzyżakowy do zawiasu CLIP / dyst. 0 mm / wys. 8.5 mm / regul. wysokości / z Euro"
+        price: 1.21
+        checked: 2026-11-13
+        note: "fits nakładane / bliźniacze / wpuszczane alike. Euro screws for the Ø5 holes every design here drills (173L6100 is the chipboard-screw plate — wrong for Ø5 holes; corrected 2026-11-16)"
+      - vendor: centrum.meble.pl
+        covers: [hinge]
+        variant: inset
+        sku: 71T3750
+        name: "Blum CLIP top 110° wpuszczany, ze sprężyną, puszka na wkręty"
+        note: "part number from Blum's catalogue (inset, with spring, screw-on); price not checked at meble.pl"
       - vendor: centrum.meble.pl
         covers: [hinge]
         variant: full
@@ -139,6 +145,100 @@ hardware:
         price: 11.35
         checked: 2026-08-18
         note: "alternative to 71T3550 + damper; same cup and same drilling"
+
+  # ---- Same Blum CLIP top 110° hinge, bought WITHOUT the plain spring (living room, 2026-11-13) --------
+  # Checked against Blum's own catalogue "CLIP top BLUMOTION / CLIP top" (2024 PDF, order tables):
+  #   71T35x0 = steel boss WITH spring, 70T35x0.TL = UNSPRUNG, 71B35x0 = BLUMOTION (soft-close);
+  #   x = 5 overlay ("nakładany"), 6 dual / half overlay ("bliźniaczy"), 7 inset; 3550 = screw-on boss.
+  # Cup Ø35, 13 mm deep (Blum: "13 mm drilling depth"; the CLIP top DIY sheet says 1/2"). Boring
+  # distance 3–7 mm; with a 0 mm plate overlay = 11 + C (full) and 1.5 + C (half), i.e. C 5 → 16 / 6.5.
+  # Cup screws: 2 × chipboard 3.5×15 (Blum 609.1500) on site — not supplier-drilled.
+  # Plate: CLIP cruciform, 0 mm, PRE-MOUNTED SYSTEM (Euro) SCREWS = 173L8100 — it goes into the Ø5 holes
+  # we order at 37 mm from the front edge, 32 mm apart (Blum: "37 mm from the front … 32 mm").
+  # 173L6100 is the CHIPBOARD-screw version (no Ø5 holes needed) — don't mix them up.
+  - id: hinge-clip-110-bm
+    type: hinge
+    name: "Concealed hinge CLIP top BLUMOTION 110° (soft-close)"
+    variants:
+      full:  { name: "full overlay (nakładany prosty)", crank: 0,
+               use: "the door covers a whole side panel" }
+      half:  { name: "half overlay (półnakładany)",     crank: 9.5,
+               use: "two doors share one divider/gable, each covering ~half of it" }
+    drill:
+      cup:   { dia: 35, depth: 13, boring: 5 }
+      plate: { pattern: system32, screws: 2 }
+    components:
+      - { id: hinge, name: "arm + Ø35 cup", per_variant: true }
+      - { id: plate, name: "mounting plate (prowadnik) with Euro screws" }
+    sourcing:
+      - { vendor: centrum.meble.pl, covers: [hinge], variant: full, sku: 71B3550,
+          name: "Zawias z hamulcem CLIP Top BLUMOTION / 110° / drzwi nakładane / puszka: na wkręty", price: 11.35, checked: 2026-11-13,
+          note: "shop p28575, Kod BLU71B3550; 13 mm cup depth. NOT for TIP-ON (it brakes)" }
+      - { vendor: centrum.meble.pl, covers: [hinge], variant: half, sku: 71B3650,
+          name: "Zawias z hamulcem CLIP Top BLUMOTION / 110° / drzwi bliźniacze / puszka: na wkręty", price: 12.18, checked: 2026-11-13,
+          note: "shop p28808, Kod BLU71B3650" }
+      - { vendor: centrum.meble.pl, covers: [plate], sku: 173L8100,
+          name: "Prowadnik krzyżakowy do zawiasu CLIP / dyst. 0 mm / wys. 8.5 mm / regul. wysokości / z Euro", price: 1.21, checked: 2026-11-13,
+          note: "shop p24619, Kod BLU173L8100EURO: Ø5 bore, 11.5 deep min (we drill 13), 37 mm setback, 32 mm spacing" }
+
+  - id: hinge-clip-110-free
+    type: hinge
+    name: "Concealed hinge CLIP top 110° UNSPRUNG (for TIP-ON doors)"
+    # A sprung hinge pulls the door shut against the TIP-ON latch — push-open doors need these.
+    variants:
+      full:  { name: "full overlay (nakładany prosty)", crank: 0,
+               use: "the door covers a whole side panel" }
+      half:  { name: "half overlay (półnakładany)",     crank: 9.5,
+               use: "two doors share one divider/gable, each covering ~half of it" }
+    drill:
+      cup:   { dia: 35, depth: 13, boring: 5 }
+      plate: { pattern: system32, screws: 2 }
+    components:
+      - { id: hinge, name: "arm + Ø35 cup", per_variant: true }
+      - { id: plate, name: "mounting plate (prowadnik) with Euro screws" }
+    sourcing:
+      - { vendor: centrum.meble.pl, covers: [hinge], variant: full, sku: 70T3550.TL,
+          name: "Zawias CLIP Top / 110° / bez sprężyny / drzwi nakładane / puszka: na wkręty", price: 6.04, checked: 2026-11-13,
+          note: "shop p61172, Kod BLU70T3550.TL — sold for TIP-ON" }
+      - { vendor: centrum.meble.pl, covers: [hinge], variant: half, sku: 70T3650.TL,
+          name: "Zawias CLIP Top / 110° / bez sprężyny / drzwi bliźniacze / puszka: na wkręty", price: 7.37, checked: 2026-11-13,
+          note: "shop p61176, Kod BLU70T3650.TL — sold for TIP-ON" }
+      - { vendor: centrum.meble.pl, covers: [plate], sku: 173L8100,
+          name: "Prowadnik krzyżakowy do zawiasu CLIP / dyst. 0 mm / wys. 8.5 mm / regul. wysokości / z Euro", price: 1.21, checked: 2026-11-13,
+          note: "shop p24619, Kod BLU173L8100EURO: Ø5 bore, 11.5 deep min (we drill 13), 37 mm setback, 32 mm spacing" }
+
+  - id: hinge-clip-95-corner
+    type: hinge
+    name: "Blind-corner hinge CLIP top BLUMOTION 95° (door hung on a fixed front strip)"
+    # The door hangs on a FIXED front panel in the same plane (a corner strip / blind panel) instead of on
+    # a side. Blum catalogue (CLIP top BLUMOTION, "Blind corner hinge inset application"): 95°, BLUMOTION,
+    # spring; cup = standard CLIP top (Ø35, 13 deep). Plate: a STANDARD 3 mm plate ("use 3 mm spaced
+    # standard mounting plates only") screwed to the strip's BACK face, its holes 21.5 mm from the strip's
+    # door-side edge ("move standard mounting plate fixing positions 15.5 mm nearer the edge of the blind
+    # corner"), 32 apart. Overlay version (door over the strip) is 79B9950 — not what we want.
+    variants:
+      inset: { name: "door flush beside the strip", crank: 0, use: "door in the same plane as the strip" }
+    drill:
+      cup:   { dia: 35, depth: 13, boring: 5 }
+      plate: { pattern: system32, screws: 2 }
+    components:
+      - { id: hinge, name: "arm + Ø35 cup", per_variant: true }
+      - { id: plate, name: "3 mm mounting plate with Euro screws" }
+    sourcing:
+      - { vendor: centrum.meble.pl, covers: [plate], sku: 173L8130,
+          name: "Prowadnik krzyżakowy do zawiasu CLIP / dyst. 3 mm / wys. 11.5 mm / regul. wysokości / z Euro", price: 1.43, checked: 2026-11-13,
+          note: "shop p24620, Kod BLU173L8130: Ø5 bore, 11.5 deep min, 32 mm spacing" }
+      # hinge 79B9550 (screw-on boss): NOT sold by centrum.meble.pl (checked 2026-11-13) — buy elsewhere.
+
+  - id: shelf-corner-support
+    type: shelf-pin
+    name: "Shelf support, plastic corner, screw-on"
+    # Screwed to the carcass on site (no supplier drilling) — for a loose lift-out panel whose height the
+    # owner sets by hand (lr-tower's hiding-place lid).
+    drill: {}
+    components:
+      - { id: item, name: "corner shelf support (wspornik półki, narożny) + screws" }
+    sourcing: []                                 # TODO SKU
 
   - id: slide-bb-350
     type: slide
